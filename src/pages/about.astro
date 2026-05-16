@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NewsletterForm from "../components/NewsletterForm.astro";
+---
+
+<BaseLayout
+  title="Pete McPherson | About"
+  description="Placeholder about page describing Pete McPherson's background and story."
+>
+  <section class="space-y-6">
+    <h1 class="font-heading text-5xl uppercase leading-none md:text-6xl">About Pete McPherson</h1>
+    <p class="max-w-3xl text-black/80">
+      Placeholder content: tell Pete's story, key milestones, and the perspective he brings to his
+      current work.
+    </p>
+    <p class="max-w-3xl text-black/80">
+      Placeholder content: add details about experience, accomplishments, and what drives the work.
+    </p>
+    <p class="max-w-3xl text-black/80">
+      Placeholder content: include personal context, values, and the type of projects Pete focuses on.
+    </p>
+  </section>
+
+  <section class="mt-20 border-t border-black/10 pt-14">
+    <NewsletterForm
+      title="Follow Pete Weekly"
+      description="Placeholder CTA copy: invite readers to subscribe for weekly ideas, stories, and updates."
+    />
+  </section>
+</BaseLayout>

@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NewsletterForm from "../components/NewsletterForm.astro";
+---
+
+<BaseLayout
+  title="Pete McPherson | Home"
+  description="Placeholder home page for Pete McPherson's portfolio and newsletter."
+>
+  <section class="space-y-8">
+    <p class="font-heading text-sm uppercase tracking-wider text-accent">Placeholder Hero Label</p>
+    <h1 class="max-w-3xl font-heading text-5xl uppercase leading-none md:text-7xl">
+      Pete McPherson builds bold ideas that help people do better work.
+    </h1>
+    <p class="max-w-2xl text-lg text-black/80">
+      Placeholder subtitle: short statement about Pete's mission, voice, and audience.
+    </p>
+    <div class="pt-2">
+      <NewsletterForm />
+    </div>
+  </section>
+
+  <section class="mt-20 space-y-6 border-t border-black/10 pt-14">
+    <h2 class="font-heading text-4xl uppercase">Quick Intro</h2>
+    <p class="max-w-3xl text-black/80">
+      Placeholder intro paragraph: this area can summarize Pete's background, current focus, and what
+      visitors should explore next.
+    </p>
+    <a
+      href="/projects"
+      class="inline-flex border border-black px-6 py-3 font-heading text-lg uppercase transition hover:border-accent hover:text-accent"
+    >
+      View Projects
+    </a>
+  </section>
+</BaseLayout>

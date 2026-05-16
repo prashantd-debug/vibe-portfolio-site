@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NewsletterForm from "../components/NewsletterForm.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+
+const projects = [
+  {
+    title: "Placeholder Project One",
+    description: "Placeholder description for a current project. Replace with real project details."
+  },
+  {
+    title: "Placeholder Project Two",
+    description: "Placeholder description for a second project. Add outcomes, audience, and goals."
+  },
+  {
+    title: "Placeholder Project Three",
+    description: "Placeholder description for another initiative. Mention scope and expected impact."
+  }
+];
+---
+
+<BaseLayout
+  title="Pete McPherson | Projects"
+  description="Placeholder projects page showcasing Pete McPherson's work."
+>
+  <section class="space-y-6">
+    <h1 class="font-heading text-5xl uppercase leading-none md:text-6xl">Projects</h1>
+    <p class="max-w-3xl text-black/80">
+      Placeholder overview: introduce the types of projects Pete is building right now.
+    </p>
+  </section>
+
+  <section class="mt-12 grid gap-6 md:grid-cols-2">
+    {projects.map((project) => <ProjectCard {...project} />)}
+  </section>
+
+  <section class="mt-20 border-t border-black/10 pt-14">
+    <NewsletterForm
+      title="Get Weekly Project Updates"
+      description="Placeholder CTA copy: invite visitors to subscribe and follow Pete's latest work."
+    />
+  </section>
+</BaseLayout>
